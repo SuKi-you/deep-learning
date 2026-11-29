@@ -21,4 +21,6 @@
 
 一个基于 PyTorch 从零手搓的微型 RNN 语言模型。纯靠底层张量拼接，实现了从零构建词表、制作错位训练对，到训练和文本生成的完整流程。
 
-[打开 Notebook](RNN_sentence_demo.ipynb)
+[打开 Notebook](RNN_sentence_demo.ipynb) · [查看分词语料](rnn_corpus.txt)
+
+语料共 96 句，每行一句，词与词之间用空格分隔。运行前，将 `corpus_path` 指向下载后的 `rnn_corpus.txt`。
